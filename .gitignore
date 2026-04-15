@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Data files (keep local)
+data/
+*.csv
+*.csv.gz
+
+# OS
+desktop.ini
+Thumbs.db
